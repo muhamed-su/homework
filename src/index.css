@@ -1,0 +1,52 @@
+@import 'antd/dist/reset.css';
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #555;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 50px 20px;
+}
+
+.user-list {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.user-list__title {
+  margin-bottom: 8px !important;
+}
+
+.user-list__text {
+  margin-bottom: 32px !important;
+  color: #6b7280;
+}
+
+.user-card {
+  width: 100%;
+  min-height: 310px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+}
+
+.user-card__content {
+  width: 100%;
+}
+
+.user-card__name {
+  margin: 0 0 8px !important;
+}
+
+.user-card__info {
+  width: 100%;
+  text-align: left;
+}
